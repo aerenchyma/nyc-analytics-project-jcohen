@@ -21,7 +21,7 @@ models:
  nyc_analytics:
    +materialized: table
 
-   hw2:
+   assignment_work:
      staging:
        +materialized: table
        +schema: nyc_transit_restaurants_hw2_staging
